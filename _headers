@@ -1,0 +1,4 @@
+/assets/*
+  Cache-Control: public, max-age=2592000
+/go/*
+  X-Robots-Tag: noindex, nofollow
