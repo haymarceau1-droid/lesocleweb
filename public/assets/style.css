@@ -302,3 +302,8 @@ th,td{padding:12px 14px}th{background:var(--soft);border-bottom-color:var(--line
 .host .btn.light{background:#fff;color:var(--host);border-color:#fff}
 .host .btn.light:hover{background:transparent;color:#fff}
 .prose .cta.host .btn.light{color:var(--host)}.prose .cta.host .btn.light:hover{color:#fff}
+/* Liens dans le texte : couleur normale, gras, soulignés en violet */
+.prose a:not(.btn){color:var(--ink);font-weight:600;text-decoration:underline;text-decoration-color:var(--host);text-decoration-thickness:2px;text-underline-offset:3px;text-decoration-skip-ink:none}
+.prose a:not(.btn):hover{color:var(--host)}
+.prose .intoc a{font-weight:400;text-decoration:none}
+.prose .cta.host small a{color:#fff;text-decoration-color:#fff}
