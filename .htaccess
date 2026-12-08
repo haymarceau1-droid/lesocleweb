@@ -1,17 +1,6 @@
-# Redirection du lien de parrainage (modifiable ici sans toucher aux pages)
+# Redirection du lien de parrainage (si hébergé chez Hostinger)
 RewriteEngine On
 RewriteRule ^go/hostinger/?$ https://www.hostinger.com/fr?REFERRALCODE=VOTRECODE [R=302,L,NE]
-
-# Forcer HTTPS et le domaine principal
 RewriteCond %{HTTPS} off
 RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
-
 ErrorDocument 404 /404.html
-
-# Cache navigateur
-<IfModule mod_expires.c>
-ExpiresActive On
-ExpiresByType text/css "access plus 1 month"
-ExpiresByType image/svg+xml "access plus 1 month"
-ExpiresByType text/html "access plus 1 hour"
-</IfModule>
