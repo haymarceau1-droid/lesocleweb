@@ -1,6 +1,0 @@
-# Redirection du lien de parrainage (si hébergé chez Hostinger)
-RewriteEngine On
-RewriteRule ^go/hostinger/?$ https://www.hostinger.com/fr?REFERRALCODE=VOTRECODE [R=302,L,NE]
-RewriteCond %{HTTPS} off
-RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
-ErrorDocument 404 /404.html
