@@ -274,3 +274,31 @@ th,td{padding:12px 14px}th{background:var(--soft);border-bottom-color:var(--line
 .prose .intoc a{color:var(--ink)}.prose .intoc a:hover{color:var(--link)}
 .blog-g>section>.feed-t,#pop-t{margin-bottom:16px}
 .intro .lead{margin-top:20px}
+
+/* ---------- Icônes arrondies ---------- */
+.ic{display:inline-grid;place-items:center;flex:none;border-radius:50%;background:var(--surface);color:var(--ink);box-shadow:var(--sh2);vertical-align:middle}
+.ic svg{width:55%;height:55%}
+.ic-xs{width:22px;height:22px;background:transparent;box-shadow:none;margin-right:6px}.ic-xs svg{width:16px;height:16px}
+.ic-sm{width:30px;height:30px;background:var(--soft);box-shadow:none}
+.ic-md{width:40px;height:40px}
+.ic-lg{width:48px;height:48px}
+.ic-xl{width:64px;height:64px;margin-bottom:18px}
+.dd>a{display:inline-flex;align-items:center}
+.w-t{display:flex;align-items:center;gap:10px}
+.w-cats a{align-items:center;gap:12px}.w-cats em{font-style:normal;flex:1}
+.cblock .feed-t{display:flex;align-items:center;gap:14px}
+.keys-t,.intoc summary{display:flex;align-items:center;gap:10px}
+.intoc summary{list-style:none}.intoc summary::-webkit-details-marker{display:none}
+.intoc summary::after{content:"+";margin-left:auto;font-weight:400;color:var(--muted)}.intoc[open] summary::after{content:"–"}
+.a-head .kicker{display:flex;justify-content:center;align-items:center;gap:8px}
+.share{gap:10px}
+.cta-h{display:flex;align-items:center;gap:14px;margin-bottom:12px}.cta-h p{margin:0!important}
+/* ---------- Hostinger en violet ---------- */
+:root{--host:#673de6;--host-d:#5025d1}
+.cta.host,.promo.host{background:var(--host);color:#ece6ff}
+.cta.host strong{color:#fff}.cta.host small,.promo.host small{color:rgba(255,255,255,.72)}.cta.host small a{color:#fff}
+.promo.host p{color:rgba(255,255,255,.82)}.promo.host .w-t{color:#fff}
+.host .ic{background:rgba(255,255,255,.16);color:#fff;box-shadow:none}
+.host .btn.light{background:#fff;color:var(--host);border-color:#fff}
+.host .btn.light:hover{background:transparent;color:#fff}
+.prose .cta.host .btn.light{color:var(--host)}.prose .cta.host .btn.light:hover{color:#fff}
