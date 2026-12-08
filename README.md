@@ -6,6 +6,15 @@ Site de guides SEO sur la création de site internet, monétisé par un lien de 
 Ouvre `config.py` : colle ton lien de parrainage dans REF_LINK, puis complète CODE POSTAL, SIRET
 et vérifie l'adresse de l'hébergeur dans les mentions légales.
 
+## Déploiement sur Cloudflare Pages (recommandé)
+Workers & Pages > Créer > Pages > Connecter à Git > `lesocleweb`, puis :
+- Branche de production : `main`
+- Preset de framework : **None**
+- Commande de build : `python3 build.py`
+- Répertoire de sortie : `dist`
+Chaque push sur `main` redéploie le site. Le lien `/go/hostinger` est géré par le fichier `_redirects`.
+Domaine : onglet « Domaines personnalisés » > `lesocleweb.fr`.
+
 ## Déploiement automatique (GitHub → Hostinger)
 1. À chaque push sur `main`, l'action GitHub `Build et deploy` lance `build.py` et publie le site
    généré sur la branche `deploy` (onglet Actions pour suivre).

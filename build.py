@@ -203,6 +203,10 @@ ExpiresByType text/html "access plus 1 hour"
 </IfModule>
 ''', encoding="utf-8")
 
+    # Cloudflare Pages : redirections et en-têtes (équivalent du .htaccess)
+    (OUT / "_redirects").write_text(f"/go/hostinger {C.REF_LINK} 302\n/go/hostinger/ {C.REF_LINK} 302\n", encoding="utf-8")
+    (OUT / "_headers").write_text("/assets/*\n  Cache-Control: public, max-age=2592000\n/go/*\n  X-Robots-Tag: noindex, nofollow\n", encoding="utf-8")
+
     (OUT / "robots.txt").write_text(f"User-agent: *\nDisallow: /go/\n\nSitemap: {C.DOMAIN}/sitemap.xml\n")
     urls = "".join(f"<url><loc>{abs_url(s)}</loc><lastmod>{C.UPDATED}</lastmod></url>" for s, p in PAGES.items() if not p.get("noindex"))
     (OUT / "sitemap.xml").write_text(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
